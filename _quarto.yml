@@ -71,6 +71,7 @@ format:
     page-layout: custom
     toc: false
     canonical-url: true
+    html-math-method: plain
     include-after-body:
       - plausible.html
       - js/hero-navbar.html
