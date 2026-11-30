@@ -1,0 +1,102 @@
+// SPDX-FileCopyrightText: 2020-present Tobias Kunze
+// SPDX-License-Identifier: Apache-2.0
+
+// Element-level rules shared by both frontend apps so the public schedule
+// and the schedule editor stay visually consistent. Emits CSS, so import
+// this exactly once per app (from its global.styl), not via vite imports.
+
+html, body
+	margin: 0
+
+.pretalx-schedule
+	// Same-origin pretalx ships `a:hover { text-decoration: underline }`
+	// (specificity 0,1,1). `.pretalx-schedule a:hover` (0,2,1) beats it
+	// regardless of stylesheet load order, and can't leak to third parties.
+	a:not(.btn)
+		color: var(--pretalx-clr-primary-text)
+		text-decoration: none
+		&:hover
+			color: var(--pretalx-clr-primary-text-dark)
+			text-decoration: none
+	a.c-linear-schedule-session
+		color: var(--pretalx-clr-text)
+
+	// Links in running text have to be recognisable without relying on
+	// colour alone (WCAG 1.4.1), so they are underlined.
+	// Implementation and selection follows the main pretalx underline styling.
+	//
+	// This has to be a literal @css block: stylus splits selectors on every
+	// comma, including the ones inside :where() and :not(), and prefixes each
+	// part with the parent selector, which silently breaks all but the first
+	// entry of each list. @css is emitted verbatim and in place, so the rules
+	// still land after the reset above.
+	@css {
+		.pretalx-schedule
+			:where(.abstract, .description, .biography, .answer, .resources, .powered-by)
+			a:where(:not(.btn, .no-underline)) {
+			text-decoration: underline;
+		}
+		.pretalx-schedule
+			:where(.abstract, .description, .biography, .answer, .resources, .powered-by)
+			a:where(:not(.btn, .no-underline)):hover {
+			text-decoration: underline;
+		}
+	}
+
+	// Vendor the rules from buntpapier's typography() so they don't pollute
+	// the global page.
+	h1, h2, h3, h4, h5, h6
+		text-rendering: optimizelegibility
+		font-weight: bold
+		margin: 0.75em 0
+		line-height: 1.6em
+	h1
+		font-size: 2.4em
+	h2
+		font-size: 1.8em
+	h3
+		font-size: 1.5em
+	h4
+		font-size: 1.3em
+	h5
+		font-size: 1em
+	h6
+		font-size: 0.9em
+		text-transform: uppercase
+
+	p
+		margin: 0.75em 0
+		line-height: 1.6em
+
+	blockquote
+		border-left: 4px solid currentColor
+		margin: 1em 0
+		padding-left: 1.5em
+		> p
+			font-weight: 300
+			font-size: 1.27em
+			line-height: 1.27em
+			margin-top: 0
+		> cite, > footer, > figcaption
+			color: $clr-grey-600
+			&:before
+				content: '\2014'
+
+	.abstract, .description, .biography, .answer
+		// nested to avoid overriding bunt-tab styling
+		ul, ol
+			margin: 0.32em 0.94em
+			padding-left: 1em
+			li
+				padding: 0.125em 0
+
+	.bunt-scrollbar
+		min-height: 0 // firefox can fuck off into space
+
+	.bunt-tooltip
+		white-space: normal
+		max-width: 200px
+		height: auto
+		line-height: 1.4
+		padding: 8px
+		background-color: rgba(0, 0, 0, 0.85)

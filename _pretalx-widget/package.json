@@ -1,0 +1,25 @@
+{
+  "name": "wombat-pretalx-schedule",
+  "version": "0.1.0",
+  "description": "Customised pretalx schedule widget (forked from pretalx/pretalx src/pretalx/frontend/schedule), built into the pretalx-schedule Quarto extension.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "buntpapier": "^2.0.0-alpha.34",
+    "dompurify": "^3.5.0",
+    "luxon": "^3.5.0",
+    "markdown-it": "^15.0.3",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.11",
+    "pug": "^3.0.4",
+    "stylus": "^0.64.0",
+    "vite": "^8.3.8"
+  },
+  "license": "Apache-2.0"
+}

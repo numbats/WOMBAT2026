@@ -4,6 +4,15 @@ description: "Browse the live, real-time schedule of talks and tutorials at WOMB
 format:
   html:
     css: [css/live.css]
+pretalx-schedule:
+  event-url: https://conf.nectric.com.au/wombat-2026/
+  format: grid
+  # Optional slide buttons, keyed by the pretalx session code (the code in
+  # the session's URL, e.g. .../talk/DSBAZG/). Either link can be omitted.
+  # slides:
+  #   DSBAZG:
+  #     pdf: https://example.org/slides.pdf
+  #     html: https://example.org/slides/
 ---
 
 ::: {.container .live-header}
@@ -12,11 +21,8 @@ format:
 Browse the upcoming talks, updated real time during the event.
 :::
 
-```{=html}
-<div class="live-widget-bleed">
-  <div class="live-widget-wrap">
-    <pretalx-schedule event-url="https://conf.nectric.com.au/wombat-2026/" format="grid"></pretalx-schedule>
-    <script defer src="https://conf.nectric.com.au/wombat-2026/schedule/widget/v2.en.js"></script>
-  </div>
-</div>
-```
+::: {.live-widget-bleed}
+::: {.live-widget-wrap}
+{{< pretalx-schedule >}}
+:::
+:::

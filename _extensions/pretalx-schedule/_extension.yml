@@ -1,0 +1,7 @@
+title: Pretalx Schedule
+author: WOMBAT 2026 organisers
+version: 0.1.0
+quarto-required: ">=1.4.0"
+contributes:
+  shortcodes:
+    - pretalx-schedule.lua
