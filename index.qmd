@@ -129,7 +129,7 @@ analytics and data science.*]{.hero-desc}
 
 ```{=html}
 <section class="community-section" id="photos">
-  <h2>Community @ WOMBAT</h2>
+  <h2>Thanks for joining us at WOMBAT 2026</h2>
   <p class="community-desc">
     WOMBAT isn't just about the talks. It's about the people in the room.<br>
     Thank you for the conversations, questions and connections that made this year so special.
