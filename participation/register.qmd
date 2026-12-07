@@ -1,6 +1,6 @@
 ---
 pagetitle: "Registration details"
-description: "Registration for WOMBAT 2026 (30 Nov – 1 Dec 2026, Melbourne, Australia) has closed. We look forward to seeing you there!"
+description: "Registration for WOMBAT 2026 (30 Nov – 1 Dec 2026, Melbourne, Australia) has closed. Thank you to everyone who came along!"
 format:
   html:
     theme:
@@ -18,7 +18,7 @@ format:
   </div>
 
   <p class="closed-message">
-    Thank you to everyone who registered! We're looking forward to seeing you in Melbourne for a fantastic two days of tutorials, talks and conversation. Check out the <a href="../program/schedule">schedule</a> to plan your days, and don't forget to grab some hex stickers for your laptop. See you at WOMBAT!
+    WOMBAT 2026 has wrapped up. Thank you to everyone who joined us in Melbourne for two fantastic days of tutorials, talks and conversation! You can look back at the <a href="../program/schedule">schedule</a> and find <a href="../live.html">slides from the talks</a>. We hope to see you again next year!
   </p>
 
   <!-- We will also have a rich collection of hex stickers available for all to choose from to decorate your laptop! -->
@@ -28,7 +28,7 @@ format:
     <section id="tutorials" class="event-card">
       <h4 data-anchor-id="tutorials">Tutorials</h4>
       <p>
-        Hands-on training in key data analysis topics from expert instructors. Each 3-hour tutorial includes a 30-minute catered tea break, offered in morning (AM) and afternoon (PM) sessions.
+        Hands-on training in key data analysis topics from expert instructors. Each 3-hour tutorial included a 30-minute catered tea break, and ran in a morning (AM) or afternoon (PM) session.
       </p>
       <div class="pricing" role="group" aria-label="Day 1 tutorial pricing, per tutorial">
         <div class="price-tier">
@@ -52,7 +52,7 @@ format:
     <section id="workshop" class="event-card">
       <h4 data-anchor-id="workshop">Workshop</h4>
       <p>
-        The workshop features a keynote presentation and invited talks from leading data analysts in academia, government, and industry, showcasing the latest tools and techniques.
+        The workshop featured a keynote presentation and invited talks from leading data analysts in academia, government, and industry, showcasing the latest tools and techniques.
       </p>
       <div class="pricing" role="group" aria-label="Day 2 workshop pricing">
         <div class="price-tier">
@@ -75,9 +75,9 @@ format:
     <!-- See you there Card -->
     <section id="see-you-there" class="event-card group-card">
       <div class="group-card-text">
-        <h4 data-anchor-id="see-you-there">See you at WOMBAT!</h4>
+        <h4 data-anchor-id="see-you-there">Thanks for coming!</h4>
         <p>
-          Already registered? Your ticket details are in your confirmation email. If you have any questions before the event, we're happy to help.
+          Have feedback on this year's WOMBAT, or a question about the event? We'd love to hear from you.
         </p>
       </div>
       <a href="mailto:buseco-ebs.wombat@monash.edu?subject=WOMBAT%202026" class="btn-register">

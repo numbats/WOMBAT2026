@@ -3,8 +3,8 @@ pagetitle: Post-workshop social
 date: 2026-12-01 18:00:00
 time: 06:00 PM
 title: Post-workshop social
-description: 'Join us after WOMBAT 2026 for drinks and conversation at The Waterside
-  (508 Flinders Street, Melbourne) from 6:00 to 8:00 PM on Tuesday 1 December.'
+description: 'WOMBAT 2026 wrapped up with drinks and conversation at The Waterside
+  (508 Flinders Street, Melbourne) on Tuesday 1 December.'
 room: The Waterside, 508 Flinders St
 card_image: /img/waterside.webp
 card_image_alt: The Waterside Hotel on Flinders Street
@@ -33,23 +33,9 @@ format:
     <div class="talk-body">
 
       <section class="talk-description">
-        <p>Keep the conversation going after the workshop! Join fellow attendees, speakers and organisers for drinks and a chat at <strong>The Waterside</strong> after the closing discussion.</p>
+        <p>The conversation kept going after the workshop, with attendees, speakers and organisers meeting for drinks and a chat at <strong>The Waterside</strong> (508 Flinders Street, Melbourne) on Tuesday 1 December.</p>
 
-        <p>We have the <strong>Level 1 Magic Tables</strong> reserved from <strong>6:00 PM to 8:00 PM</strong> on Tuesday 1 December. Space is limited to around 50 people, and walk-ins to the venue are always welcome.</p>
-
-        <p>
-          <strong>The Waterside</strong><br>
-          508 Flinders Street (corner of King Street)<br>
-          Melbourne VIC 3000
-        </p>
-
-        <p>The main entrance is at 508 Flinders Street, and there is an accessible entrance on King Street.</p>
-
-        <div class="talk-cta">
-          <a href="https://www.google.com/maps/search/?api=1&query=The+Waterside+Hotel+508+Flinders+Street+Melbourne+VIC+3000" class="btn-register" target="_blank" rel="noopener">
-            Open in maps
-          </a>
-        </div>
+        <p>Thank you to everyone who joined us!</p>
       </section>
 
       <!-- Sidebar -->

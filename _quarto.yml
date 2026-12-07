@@ -41,6 +41,8 @@ website:
     right:
       - text: Schedule
         href: program/schedule
+      - text: Slides
+        href: live.qmd
       - text: Contact
         href: contact.qmd
       - text: About
@@ -51,8 +53,6 @@ website:
             href: about/committee
           - text: Past Events
             href: about/past-events.qmd
-      - text: Live Program
-        href: live.qmd
   page-footer: 
     left: "Workshop Organised by the Monash Business Analytics Team"
     right: 
@@ -76,7 +76,6 @@ format:
       - plausible.html
       - js/hero-navbar.html
       - js/hero-wave.html
-      - js/live-status.html
 
 # editor: visual
 

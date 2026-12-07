@@ -19,45 +19,50 @@
     .community-desc {
       font-size: 1.125rem;
       color: #555;
-      max-width: 700px;
+      max-width: 760px;
       margin: 0 auto 3rem auto;
     }
 
 
-    /* =========================================
-       Gallery (CSS Grid for Responsiveness)
-       ========================================= */
-       .gallery img {
-  opacity: 0;
-  transform: translateY(50px) scale(0.95);
-  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), 
-              transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+/* =========================================
+   Bento photo collage
+   4 x 4 grid of 4:3 cells, so every photo keeps its native shape except
+   the 2x1 "wide" one.
+   ========================================= */
+.bento-wrap {
+  container-type: inline-size;
 }
 
-.gallery img.is-visible {
-  opacity: 1;
-  transform: translateY(0) scale(1);
+.bento {
+  --gap: 0.75rem;
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: calc((100cqw - 3 * var(--gap)) / 4 * 0.75);
+  grid-template-areas:
+    "feature feature b     c"
+    "feature feature d     e"
+    "f       g       panel panel"
+    "wide    wide    panel panel";
 }
-    .gallery {
-      display: grid;
-      /* Automatically creates columns based on available space. 
-         Desktop: larger images. Mobile: automatically shrinks and stacks. */
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 1.5rem;
-    }
 
-    .gallery img {
-      width: 100%;
-      height: 250px;
-      object-fit: cover; /* Ensures images don't stretch weirdly */
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-    }
+.bento img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
 
-    .gallery img:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-    }
+.bento-feature { grid-area: feature; }
+.bento-panel { grid-area: panel; }
+.bento-wide { grid-area: wide; object-position: center 60%; }
+.bento-b { grid-area: b; }
+.bento-c { grid-area: c; }
+.bento-d { grid-area: d; }
+.bento-e { grid-area: e; }
+.bento-f { grid-area: f; }
+.bento-g { grid-area: g; }
 
     /* =========================================
        Mobile Adjustments
@@ -70,12 +75,33 @@
       .community-section h1 { font-size: 2rem; }
       .contact-section h2 { font-size: 1.75rem; }
 
-      .gallery {
-        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-        gap: 1rem;
-      }
-
-      .gallery img {
-        height: 180px; 
-      }
     }
+
+/* Two columns on narrow screens: large photos full width, the rest paired. */
+@media (max-width: 768px) {
+  .community-section {
+    padding-inline: 1rem;
+  }
+
+  .bento {
+    --gap: 0.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: calc((100cqw - var(--gap)) / 2 * 0.75);
+    grid-template-areas: none;
+  }
+
+  .bento img {
+    grid-area: auto;
+    border-radius: 8px;
+  }
+
+  .bento .bento-feature,
+  .bento .bento-panel {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .bento .bento-wide {
+    grid-column: span 2;
+  }
+}

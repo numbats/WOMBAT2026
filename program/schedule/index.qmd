@@ -189,7 +189,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 ```
 
-<!-- The schedule will be announced nearer to the event. -->
 ::: {.container}
 ## Day 1: Tutorials
 

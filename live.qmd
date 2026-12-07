@@ -1,6 +1,6 @@
 ---
-pagetitle: "Live Program"
-description: "Browse the live, real-time schedule of talks and tutorials at WOMBAT 2026 in Melbourne, Australia."
+pagetitle: "Program & Slides"
+description: "Browse the program and talk slides from WOMBAT 2026 in Melbourne, Australia."
 format:
   html:
     css: [css/live.css]
@@ -9,16 +9,32 @@ pretalx-schedule:
   format: grid
   # Optional slide buttons, keyed by the pretalx session code (the code in
   # the session's URL, e.g. .../talk/DSBAZG/). Either link can be omitted.
-  # slides:
-  #   DSBAZG:
-  #     pdf: https://example.org/slides.pdf
-  #     html: https://example.org/slides/
+  slides:
+    DSBAZG:
+      pdf: slides/hyndman_wombat_2026.pdf
+      html: https://robjhyndman.com/talks/wombat_2026.html
+    LLGRVM:
+      pdf: slides/thiyanga_wombat_2026.pdf
+      html: https://thiyangt.github.io/wombat2026/#/section
+    V3TNQS:
+      pdf: slides/shanika_wickramasuriya_wombat_2026.pdf
+    LDBUTX:
+      pdf: slides/priya_dingorkar_wombat_2026.pdf
+    KAMAAS:
+      pdf: slides/maliny_wombat_2026.pdf
+      html: https://www.malinypo.com/presentation_slide_WOMBAT2026/#/
+    TEFDRV:
+      pdf: slides/yeasmin_khandakar_wombat_2026.pdf
+    TDDWAC:
+      pdf: slides/zola_batsaikhan_wombat_2026.pdf
+    CUT7T3:
+      html: https://pkg.mitchelloharawild.com/talk-mixtime-wombat26/
 ---
 
 ::: {.container .live-header}
-# Live Program
+# Program & Slides
 
-Browse the upcoming talks, updated real time during the event.
+Thank you for joining us at WOMBAT 2026! Browse the program and find slides from the talks below.
 :::
 
 ::: {.live-widget-bleed}
