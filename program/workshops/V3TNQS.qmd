@@ -21,6 +21,7 @@ format:
   html:
     css: ../../css/talks.css
 slides_url: ~
+youtube: LK3jVuPWCNA
 
 ---
 
@@ -38,6 +39,11 @@ slides_url: ~
       </div>
       <h1 class="talk-title">Immutable by design: Trace-minimised forecasts for hierarchical time series</h1>
     </header>
+
+    <!-- Recording -->
+    <div class="talk-video">
+      <iframe src="https://www.youtube-nocookie.com/embed/LK3jVuPWCNA" title="Recording of this session" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+    </div>
 
     <!-- Body Section -->
     <div class="talk-body">

@@ -21,6 +21,7 @@ format:
   html:
     css: ../../css/talks.css
 slides_url: ~
+youtube: I_AXPDtqLqw
 
 ---
 
@@ -38,6 +39,11 @@ slides_url: ~
       </div>
       <h1 class="talk-title">Spotting the weird ones</h1>
     </header>
+
+    <!-- Recording -->
+    <div class="talk-video">
+      <iframe src="https://www.youtube-nocookie.com/embed/I_AXPDtqLqw" title="Recording of this session" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+    </div>
 
     <!-- Body Section -->
     <div class="talk-body">

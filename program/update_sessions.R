@@ -113,6 +113,7 @@ write_session_qmd <- function(x, ...) {
     front <- rmarkdown::yaml_front_matter(path)
     if (!is.null(front$description)) x$description <- escape_html(front$description)
     x$slides_url <- front$slides_url
+    x$youtube <- front$youtube
     if (!is.null(front$pagetitle)) x$pagetitle <- escape_html(front$pagetitle)
     x$online <- front$online
   }
@@ -170,7 +171,8 @@ write_session_qmd <- function(x, ...) {
       `open-graph` = list(image = social_card),
       `twitter-card` = list(image = social_card),
       format = list(html = list(css = "../../css/talks.css")),
-      slides_url = x$slides_url
+      slides_url = x$slides_url,
+      youtube = x$youtube
     ),
     # Render logical online as bare true/false (matching the existing
     # hand-edited convention) instead of yaml::as.yaml's default yes/no.

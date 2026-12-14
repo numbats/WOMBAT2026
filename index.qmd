@@ -118,6 +118,11 @@ analytics and data science.*]{.hero-desc}
   our speakers, tutors, volunteers and attendees made it a fantastic two days.
 </p>
 
+<p class="hero-closed">
+  Talk recordings are now available! Click on the talks below, or watch the
+  <a href="https://www.youtube.com/playlist?list=PLQTFWm3Ih5CE" target="_blank" rel="noopener">YouTube playlist</a>.
+</p>
+
 <p class="hero-note">
   <span class="hero-note-label">Note</span>
   <em>There are two annual WOMBAT events, both in Melbourne, a week apart.<br>This one is about data analytics; the other is about mathematical optimisation.</em>
@@ -306,14 +311,14 @@ analytics and data science.*]{.hero-desc}
 ##### Keynote {.no-anchor}
 :::
 
-<!-- Hand-written, not a listing: this points back up to the Keynote
-     section already on this page rather than duplicating it, so it isn't
-     a good fit for the per-item listing templates below. Source:
+<!-- Hand-written, not a listing: the keynote has its own section on this
+     page, so it only needs a compact row here linking to the session page
+     (and its recording). Source:
      program/workshops/DSBAZG.qmd -- keep the name/photo/time in sync with
      that file if the keynote changes. -->
 ```{=html}
 <div class="people-row">
-  <a href="#keynote" class="person-card">
+  <a href="program/workshops/DSBAZG.html" class="person-card">
     <div class="person-time">9:00 AM</div>
     <div class="pc-row">
       <div class="avatar-slot">
@@ -321,7 +326,7 @@ analytics and data science.*]{.hero-desc}
       </div>
       <div class="person-main">
         <div class="person-name">Rob Hyndman</div>
-        <div class="person-title">Spotting the weird ones (details above)</div>
+        <div class="person-title">Spotting the weird ones</div>
       </div>
     </div>
   </a>
