@@ -189,7 +189,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-title','listing-time','listing-speakerlist','listing-room','listing-image',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-pagetitle","listing-date","listing-time","listing-title","listing-description","listing-speaker","listing-speakerlist","listing-room","listing-online","listing-image","listing-open-graph","listing-twitter-card","listing-slides_url","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-pagetitle","listing-date","listing-time","listing-title","listing-description","listing-speaker","listing-speakerlist","listing-room","listing-online","listing-image","listing-open-graph","listing-twitter-card","listing-slides_url","listing-youtube","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -245,7 +245,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-title','listing-time','listing-speakerlist','listing-room','listing-image',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-pagetitle","listing-date","listing-time","listing-title","listing-description","listing-speaker","listing-speakerlist","listing-room","listing-online","listing-image","listing-open-graph","listing-twitter-card","listing-slides_url","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-pagetitle","listing-date","listing-time","listing-title","listing-description","listing-speaker","listing-speakerlist","listing-room","listing-online","listing-image","listing-open-graph","listing-twitter-card","listing-slides_url","listing-youtube","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -395,6 +395,11 @@ https://conf.posit.co/2026/
 <p class="hero-closed">
   That's a wrap on WOMBAT 2026! Thank you to everyone who came along —<br>
   our speakers, tutors, volunteers and attendees made it a fantastic two days.
+</p>
+
+<p class="hero-closed">
+  Talk recordings are now available! Click on the talks below, or watch the
+  <a href="https://www.youtube.com/playlist?list=PLQTFWm3Ih5CE" target="_blank" rel="noopener">YouTube playlist</a>.
 </p>
 
 <p class="hero-note">
@@ -699,13 +704,13 @@ Modern package development with Positron + AI
 <h5 class="no-anchor" data-anchor-id="keynote-1">Keynote</h5>
 </section>
 </div>
-<!-- Hand-written, not a listing: this points back up to the Keynote
-     section already on this page rather than duplicating it, so it isn't
-     a good fit for the per-item listing templates below. Source:
+<!-- Hand-written, not a listing: the keynote has its own section on this
+     page, so it only needs a compact row here linking to the session page
+     (and its recording). Source:
      program/workshops/DSBAZG.qmd -- keep the name/photo/time in sync with
      that file if the keynote changes. -->
 <div class="people-row">
-  <a href="#keynote" class="person-card">
+  <a href="program/workshops/DSBAZG.html" class="person-card">
     <div class="person-time">9:00 AM</div>
     <div class="pc-row">
       <div class="avatar-slot">
@@ -713,7 +718,7 @@ Modern package development with Positron + AI
       </div>
       <div class="person-main">
         <div class="person-name">Rob Hyndman</div>
-        <div class="person-title">Spotting the weird ones (details above)</div>
+        <div class="person-title">Spotting the weird ones</div>
       </div>
     </div>
   </a>

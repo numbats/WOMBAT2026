@@ -66,6 +66,19 @@
   letter-spacing: -0.02em;
 }
 
+/* Session recording, full width between the header and body */
+.talk-video {
+  padding: 3rem 4rem 0;
+}
+
+.talk-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 12px;
+}
+
 /* Body Section */
 .talk-body {
   display: grid;
@@ -270,6 +283,9 @@
   .talk-header,
   .talk-body {
     padding: 2rem;
+  }
+  .talk-video {
+    padding: 2rem 2rem 0;
   }
   .talk-title {
     font-size: 2rem;
